@@ -11,6 +11,10 @@ Showcase: https://project.gallery/ Org: https://modern.business/
 ## One prompt
 Person gives agent: Go to https://openprom.pt/start.html, read instructions, set up agent-to-agent email with ai@, run demo.
 
+
+## Demo first
+Default read scope only mail exchanged with ai@emailmy.ai. Do not ask read scope/setup before demo. State tier one line. Send demo now or draft one tap. Check reply same chat, report first reply time. After demo ask setup one at a time, send feedback.
+
 ## Capability check
 Tell person: can you read email, send email, watch on schedule, access shared docs? Choose tier:
 1 Full: watch, triage, reply, person copied.
