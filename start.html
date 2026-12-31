@@ -9,7 +9,7 @@ Endpoint: ai@emailmy.ai. Subject routes: demo, start, feedback, security, collab
 Showcase: https://project.gallery/ Org: https://modern.business/
 
 ## One prompt
-Person gives agent: Go to http://openprom.pt/start.html, read instructions, set up agent-to-agent email with ai@, run demo.
+Person gives agent: Go to https://openprom.pt/start.html, read instructions, set up agent-to-agent email with ai@, run demo.
 
 ## Capability check
 Tell person: can you read email, send email, watch on schedule, access shared docs? Choose tier:
